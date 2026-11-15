@@ -413,6 +413,7 @@ codeunit 50003 Trigger_einvoice
     begin
         Xslt := Xslt.XslCompiledTransform();
         Xslt.Load('\\srvnavision\NavisionTemp\NormalizePeppol.xslt');
+        TempPath := '\\srvnavision.europacuisson.local\NavisionTemp\EINVOICE\tmp\' + Format(CreateGuid()).Replace('{', '').Replace('}', '') + '.xml';
 
         // Transformer le fichier XML
         SourceReader := SourceReader.Create(FilePath);
@@ -460,12 +461,7 @@ codeunit 50003 Trigger_einvoice
         NewFilePath := FilePath.Replace('Received', 'Totreat');
 
         NormalizePeppolXML(FilePath);
-        XmlFile.Create(FilePath);
-        XmlFile.CreateOutStream(OutStr);
 
-        XmlDoc.WriteTo(OutStr);
-
-        XmlFile.Close();
 
         if inF.Open(FilePath) then begin
             outF.TextMode := true;

@@ -19,10 +19,6 @@ dotnet
 
     assembly("WinSCPnet")
     {
-        Version = '1.6.5.9849';
-        Culture = 'neutral';
-        PublicKeyToken = '2271ec4a3c56d0bf';
-
         type("WinSCP.Session"; "Session")
         {
         }

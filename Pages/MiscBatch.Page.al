@@ -57,49 +57,25 @@ page 50069 "Misc Batch"
                     emailmsg: Codeunit "Email Message";
                     emailsend: Codeunit Email;
                 begin
-                    emailmsg.Create('g.dangremont@europacuisson.com', 'Subject1', 'body1', true);
-                    emailmsg.AppendToBody('test2');
-                    emailsend.Send(emailmsg, Enum::"Email Scenario"::Default);
+                    //emailmsg.Create('g.dangremont@europacuisson.com', 'Subject1', 'body1', true);
+                    //emailmsg.AppendToBody('test2');
+                    //emailsend.Send(emailmsg, Enum::"Email Scenario"::Default);
 
                     Message('ok');
                 end;
             }
-            action("2")
+            action("CheckPeppol")
             {
-                Caption = '2';
+                Caption = 'CheckPeppol';
 
                 trigger OnAction()
                 var
 
-                    scan: Codeunit "WS Scan";
-                    pal: Record Pallet;
-                    pg: Page "Prévisions ventes";
-                    Items: Record Item;
-                    T111: Record "Sales Shipment Line";
-                    T472: Record "Job Queue Entry";
-                    Vend: Record Vendor;
-                    T39: Record "Purchase Line";
-                    RecPallet_l: Record Pallet;
-                    T32: Record "Item Ledger Entry";
-                    T337: Record "Reservation Entry";
-                    T83: Record "Item Journal Line";
-                    i: Integer;
-                    NextSeq: Integer;
-                    CUProd: Codeunit "Integration Tft and Prod";
-                    T14: Record Location;
-                    CU50046: Codeunit Integration_Items;
-                    T7312: Record "Warehouse Entry";
-                    CU5407: Codeunit "Prod. Order Status Management";
-                    r: Record "Manufacturing Setup";
-                    c: Code[10];
-                    CU50012: Codeunit "Prod. Order Status Manageme EC";
+
+                    CU50003: Codeunit Trigger_einvoice;
                 begin
 
-                    T36.Reset;
-                    T36.SetRange("Location Code", 'RD');
-                    T36.SetRange("Promised Delivery Date", 20210101D, 20250630D);
-                    Message('%1', T36.Count);
-                    T36.DeleteAll;
+                    CU50003.CheckInbox();
 
                     Message('ok');
                 end;
@@ -174,60 +150,43 @@ page 50069 "Misc Batch"
                     Message(Msg);
                 end;
             }
-            action("Valid pal")
+            action("test FTP")
             {
-
                 trigger OnAction()
                 var
-                    dlg: Dialog;
-                    PalletJnl: Record "Pallet Journal";
-                    CUscan: Codeunit "Scan Management";
-                    iCount: Integer;
-                    iC: Integer;
-                    No: Code[20];
-                    SaleL: Record "Sales Line";
-                    TftL: Record "Transfer Line";
+
+                    WinSCPSesh: DotNet Session;
+                    WinSCPSessionOptions: DotNet SessionOptions;
+                    WinSCPTransferOptions: DotNet TransferOptions;
+                    WinSCPProtocol: DotNet Protocol;
+                    WinSCPTransferResumeSupport: DotNet TransferResumeSupport;
+                    WinSCPTransferResumeSupportState: DotNet TransferResumeSupportState;
+                    WinSCPTransferResult: DotNet TransferOperationResult;
+
+                    buffer: Record "Name/Value Buffer" temporary;
+
+
                 begin
-                    No := 'OTS-E21-00611';
-
-                    dlg.Open('@1@@@@@@@@@@@@@@@@@@@@@@');
-                    PalletJnl.Reset;
-                    PalletJnl.SetRange("Document No.", No);
-                    iCount := PalletJnl.Count;
-                    iC := 1;
-                    if PalletJnl.FindSet then
-                        repeat
-                            CUscan.PutAwayPalletWithUser(PalletJnl."SSCC No.", 'DEPART3', '');
-                            iC := iC + 1;
-                            dlg.Update(1, Round(iC / iCount * 10000, 1));
-                        until PalletJnl.Next = 0;
-                    dlg.Close;
 
 
-                    SaleL.Reset;
-                    SaleL.SetRange("Document Type", SaleL."Document Type"::Order);
-                    SaleL.SetRange("Document No.", No);
-                    if SaleL.FindSet then
-                        repeat
-                            SaleL."Bin Code" := 'DEPART3';
-                            SaleL.Modify;
-                        until SaleL.Next = 0;
+                    WinSCPSessionOptions := WinSCPSessionOptions.SessionOptions();
+                    WinSCPSessionOptions.Protocol := WinSCPProtocol.Ftp;
+                    WinSCPSessionOptions.HostName := 'eu1.babelway.net';
+                    WinSCPSessionOptions.PortNumber := 21;
+                    WinSCPSessionOptions.UserName := 'EUROPACUISSON';
+                    WinSCPSessionOptions.Password := 'Europacuisson7522';
+                    //WinSCPSessionOptions.GiveUpSecurityAndAcceptAnySshHostKey := TRUE;
 
-
-                    TftL.Reset;
-                    TftL.SetRange("Document No.", No);
-                    if TftL.FindSet then
-                        repeat
-                            TftL."Transfer-from Bin Code" := 'DEPART3';
-                            TftL.Modify;
-                        until TftL.Next = 0;
-
-
-
-
-
-
-                    Message('Fini');
+                    WinSCPSesh := WinSCPSesh.Session();
+                    WinSCPSesh.Open(WinSCPSessionOptions);
+                    if WinSCPSesh.Opened then begin
+                        WinSCPTransferOptions := WinSCPTransferOptions.TransferOptions();
+                        WinSCPTransferOptions.TransferMode := 0;
+                        WinSCPTransferResumeSupport := WinSCPTransferOptions.ResumeSupport;
+                        WinSCPTransferResumeSupport.State(WinSCPTransferResumeSupportState.Off);
+                        WinSCPSesh.GetFiles('/PROD/PEPPOL_INVOICE_IN', '\\srvnavision\NavisionTemp\EINVOICE\EINVOICE_Received', true, WinSCPTransferOptions);
+                        WinSCPSesh.Dispose();
+                    end;
                 end;
             }
             action(corrPalJnl)
