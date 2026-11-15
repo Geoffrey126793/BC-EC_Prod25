@@ -435,5 +435,21 @@ codeunit 50047 Integration_Purchase
             end;
         end;
     end;
+
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Approvals Mgmt.", OnBeforePrePostApprovalCheckPurch, '', false, false)]
+    local procedure "Approvals Mgmt._OnBeforePrePostApprovalCheckPurch"(var PurchaseHeader: Record "Purchase Header"; var Result: Boolean; var IsHandled: Boolean)
+    var
+        cuUtils: codeunit Utils;
+    begin
+        if PurchaseHeader.Status = PurchaseHeader.Status::Open then begin
+            if cuUtils.IsInGroup('COMPTA-USER') then begin
+                PurchaseHeader.Status := PurchaseHeader.Status::Released;
+                PurchaseHeader.MODIFY;
+            end;
+        end;
+    end;
+
+
+
 }
 
