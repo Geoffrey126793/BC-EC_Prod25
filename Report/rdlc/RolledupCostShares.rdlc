@@ -10,6 +10,292 @@
       <rd:DataSourceID>85900e8d-1c53-4e22-bdeb-3f05ba174b28</rd:DataSourceID>
     </DataSource>
   </DataSources>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+      <Fields>
+        <Field Name="COMPANYNAME">
+          <DataField>COMPANYNAME</DataField>
+        </Field>
+        <Field Name="Text000___FORMAT__Calc_Date__">
+          <DataField>Text000___FORMAT__Calc_Date__</DataField>
+        </Field>
+        <Field Name="FORMAT_TODAY_0_4_">
+          <DataField>FORMAT_TODAY_0_4_</DataField>
+        </Field>
+        <Field Name="USERID">
+          <DataField>USERID</DataField>
+        </Field>
+        <Field Name="CurrReport_PAGENO">
+          <DataField>CurrReport_PAGENO</DataField>
+        </Field>
+        <Field Name="ShowMatriceDetail">
+          <DataField>ShowMatriceDetail</DataField>
+        </Field>
+        <Field Name="ShowABC">
+          <DataField>ShowABC</DataField>
+        </Field>
+        <Field Name="Item_TABLECAPTION__________ItemFilter">
+          <DataField>Item_TABLECAPTION__________ItemFilter</DataField>
+        </Field>
+        <Field Name="ItemFilter">
+          <DataField>ItemFilter</DataField>
+        </Field>
+        <Field Name="Item__No__">
+          <DataField>Item__No__</DataField>
+        </Field>
+        <Field Name="Item_Description">
+          <DataField>Item_Description</DataField>
+        </Field>
+        <Field Name="MatriceCostFirst">
+          <DataField>MatriceCostFirst</DataField>
+        </Field>
+        <Field Name="MatriceCostFirstFormat">
+          <DataField>MatriceCostFirstFormat</DataField>
+        </Field>
+        <Field Name="ABCCostFirst">
+          <DataField>ABCCostFirst</DataField>
+        </Field>
+        <Field Name="ABCCostFirstFormat">
+          <DataField>ABCCostFirstFormat</DataField>
+        </Field>
+        <Field Name="Rolled_up_Cost_SharesCaption">
+          <DataField>Rolled_up_Cost_SharesCaption</DataField>
+        </Field>
+        <Field Name="PageCaption">
+          <DataField>PageCaption</DataField>
+        </Field>
+        <Field Name="CapacityCostCaption">
+          <DataField>CapacityCostCaption</DataField>
+        </Field>
+        <Field Name="MaterialCostCaption">
+          <DataField>MaterialCostCaption</DataField>
+        </Field>
+        <Field Name="BOMCompQtyBaseCaption">
+          <DataField>BOMCompQtyBaseCaption</DataField>
+        </Field>
+        <Field Name="ProdBOMLine_Index__DescriptionCaption">
+          <DataField>ProdBOMLine_Index__DescriptionCaption</DataField>
+        </Field>
+        <Field Name="ProdBOMLine_Index___No__Caption">
+          <DataField>ProdBOMLine_Index___No__Caption</DataField>
+        </Field>
+        <Field Name="PADSTR____Level________FORMAT_Level_Caption">
+          <DataField>PADSTR____Level________FORMAT_Level_Caption</DataField>
+        </Field>
+        <Field Name="CompItem__Base_Unit_of_Measure_Caption">
+          <DataField>CompItem__Base_Unit_of_Measure_Caption</DataField>
+        </Field>
+        <Field Name="Cost">
+          <DataField>Cost</DataField>
+        </Field>
+        <Field Name="CostFormat">
+          <DataField>CostFormat</DataField>
+        </Field>
+        <Field Name="Matrice_tmp_Pondération">
+          <DataField>Matrice_tmp_Pondération</DataField>
+        </Field>
+        <Field Name="Matrice_tmp_PondérationFormat">
+          <DataField>Matrice_tmp_PondérationFormat</DataField>
+        </Field>
+        <Field Name="Matrice_tmp__Description_centre_">
+          <DataField>Matrice_tmp__Description_centre_</DataField>
+        </Field>
+        <Field Name="Matrice_tmp__Centre_de_charges_">
+          <DataField>Matrice_tmp__Centre_de_charges_</DataField>
+        </Field>
+        <Field Name="Atelier">
+          <DataField>Atelier</DataField>
+        </Field>
+        <Field Name="matriceLoop1_Number">
+          <DataField>matriceLoop1_Number</DataField>
+        </Field>
+        <Field Name="ABC_Params_LineNo">
+          <DataField>ABC_Params_LineNo</DataField>
+        </Field>
+        <Field Name="ABC_Params_Activity">
+          <DataField>ABC_Params_Activity</DataField>
+        </Field>
+        <Field Name="ABC_Params_Ressource">
+          <DataField>ABC_Params_Ressource</DataField>
+        </Field>
+        <Field Name="ABC_Params_ActivityDesc">
+          <DataField>ABC_Params_ActivityDesc</DataField>
+        </Field>
+        <Field Name="ABC_Params_RessourceDesc">
+          <DataField>ABC_Params_RessourceDesc</DataField>
+        </Field>
+        <Field Name="ABC_Params_Rendement">
+          <DataField>ABC_Params_Rendement</DataField>
+        </Field>
+        <Field Name="ABC_Params_RendementFormat">
+          <DataField>ABC_Params_RendementFormat</DataField>
+        </Field>
+        <Field Name="ABC_Params_Unite">
+          <DataField>ABC_Params_Unite</DataField>
+        </Field>
+        <Field Name="ABC_Params_NbreOp">
+          <DataField>ABC_Params_NbreOp</DataField>
+        </Field>
+        <Field Name="ABC_Params_NbreOpFormat">
+          <DataField>ABC_Params_NbreOpFormat</DataField>
+        </Field>
+        <Field Name="ABC_Params_CoutKg">
+          <DataField>ABC_Params_CoutKg</DataField>
+        </Field>
+        <Field Name="ABC_Params_CoutKgFormat">
+          <DataField>ABC_Params_CoutKgFormat</DataField>
+        </Field>
+        <Field Name="Item__Rolled_up_Material_Cost_">
+          <DataField>Item__Rolled_up_Material_Cost_</DataField>
+        </Field>
+        <Field Name="Item__Rolled_up_Material_Cost_Format">
+          <DataField>Item__Rolled_up_Material_Cost_Format</DataField>
+        </Field>
+        <Field Name="TotalMatriceCost">
+          <DataField>TotalMatriceCost</DataField>
+        </Field>
+        <Field Name="TotalMatriceCostFormat">
+          <DataField>TotalMatriceCostFormat</DataField>
+        </Field>
+        <Field Name="TotalABC">
+          <DataField>TotalABC</DataField>
+        </Field>
+        <Field Name="TotalABCFormat">
+          <DataField>TotalABCFormat</DataField>
+        </Field>
+        <Field Name="Cost_Shares_for_this_ItemCaption">
+          <DataField>Cost_Shares_for_this_ItemCaption</DataField>
+        </Field>
+        <Field Name="BOMLoop_Number">
+          <DataField>BOMLoop_Number</DataField>
+        </Field>
+        <Field Name="ProdBOMLine_Index___No__">
+          <DataField>ProdBOMLine_Index___No__</DataField>
+        </Field>
+        <Field Name="ProdBOMLine_Index__Description">
+          <DataField>ProdBOMLine_Index__Description</DataField>
+        </Field>
+        <Field Name="BOMCompQtyBase">
+          <DataField>BOMCompQtyBase</DataField>
+        </Field>
+        <Field Name="BOMCompQtyBaseFormat">
+          <DataField>BOMCompQtyBaseFormat</DataField>
+        </Field>
+        <Field Name="PADSTR____Level________FORMAT_Level_">
+          <DataField>PADSTR____Level________FORMAT_Level_</DataField>
+        </Field>
+        <Field Name="MaterialCost">
+          <DataField>MaterialCost</DataField>
+        </Field>
+        <Field Name="MaterialCostFormat">
+          <DataField>MaterialCostFormat</DataField>
+        </Field>
+        <Field Name="CompItem__Base_Unit_of_Measure_">
+          <DataField>CompItem__Base_Unit_of_Measure_</DataField>
+        </Field>
+        <Field Name="ShowLine1">
+          <DataField>ShowLine1</DataField>
+        </Field>
+        <Field Name="MaterialCostSim">
+          <DataField>MaterialCostSim</DataField>
+        </Field>
+        <Field Name="MaterialCostSimFormat">
+          <DataField>MaterialCostSimFormat</DataField>
+        </Field>
+        <Field Name="MatriceCost">
+          <DataField>MatriceCost</DataField>
+        </Field>
+        <Field Name="MatriceCostFormat">
+          <DataField>MatriceCostFormat</DataField>
+        </Field>
+        <Field Name="TotalCostSim">
+          <DataField>TotalCostSim</DataField>
+        </Field>
+        <Field Name="TotalCostSimFormat">
+          <DataField>TotalCostSimFormat</DataField>
+        </Field>
+        <Field Name="ABCCost">
+          <DataField>ABCCost</DataField>
+        </Field>
+        <Field Name="ABCCostFormat">
+          <DataField>ABCCostFormat</DataField>
+        </Field>
+        <Field Name="Integer_Number">
+          <DataField>Integer_Number</DataField>
+        </Field>
+        <Field Name="Matrice_tmp__Centre_de_charges__Control1000000005">
+          <DataField>Matrice_tmp__Centre_de_charges__Control1000000005</DataField>
+        </Field>
+        <Field Name="Matrice_tmp_Pondération_Control1000000006">
+          <DataField>Matrice_tmp_Pondération_Control1000000006</DataField>
+        </Field>
+        <Field Name="Matrice_tmp_Pondération_Control1000000006Format">
+          <DataField>Matrice_tmp_Pondération_Control1000000006Format</DataField>
+        </Field>
+        <Field Name="Matrice_tmp__Description_centre__Control1000000007">
+          <DataField>Matrice_tmp__Description_centre__Control1000000007</DataField>
+        </Field>
+        <Field Name="Cost_Control1000000008">
+          <DataField>Cost_Control1000000008</DataField>
+        </Field>
+        <Field Name="Cost_Control1000000008Format">
+          <DataField>Cost_Control1000000008Format</DataField>
+        </Field>
+        <Field Name="cost_matrice">
+          <DataField>cost_matrice</DataField>
+        </Field>
+        <Field Name="cost_matriceFormat">
+          <DataField>cost_matriceFormat</DataField>
+        </Field>
+        <Field Name="Atelier_Control1000000017">
+          <DataField>Atelier_Control1000000017</DataField>
+        </Field>
+        <Field Name="matriceLoop_Number">
+          <DataField>matriceLoop_Number</DataField>
+        </Field>
+        <Field Name="ABC_Params_LineNo2">
+          <DataField>ABC_Params_LineNo2</DataField>
+        </Field>
+        <Field Name="ABC_Params_Activity2">
+          <DataField>ABC_Params_Activity2</DataField>
+        </Field>
+        <Field Name="ABC_Params_Ressource2">
+          <DataField>ABC_Params_Ressource2</DataField>
+        </Field>
+        <Field Name="ABC_Params_ActivityDesc2">
+          <DataField>ABC_Params_ActivityDesc2</DataField>
+        </Field>
+        <Field Name="ABC_Params_RessourceDesc2">
+          <DataField>ABC_Params_RessourceDesc2</DataField>
+        </Field>
+        <Field Name="ABC_Params_Rendement2">
+          <DataField>ABC_Params_Rendement2</DataField>
+        </Field>
+        <Field Name="ABC_Params_Rendement2Format">
+          <DataField>ABC_Params_Rendement2Format</DataField>
+        </Field>
+        <Field Name="ABC_Params_Unite2">
+          <DataField>ABC_Params_Unite2</DataField>
+        </Field>
+        <Field Name="ABC_Params_NbreOp2">
+          <DataField>ABC_Params_NbreOp2</DataField>
+        </Field>
+        <Field Name="ABC_Params_NbreOp2Format">
+          <DataField>ABC_Params_NbreOp2Format</DataField>
+        </Field>
+        <Field Name="ABC_Params_CoutKg2">
+          <DataField>ABC_Params_CoutKg2</DataField>
+        </Field>
+        <Field Name="ABC_Params_CoutKg2Format">
+          <DataField>ABC_Params_CoutKg2Format</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
   <ReportSections>
     <ReportSection>
       <Body>
@@ -2064,31 +2350,33 @@
                     </TablixCell>
                     <TablixCell>
                       <CellContents>
-                        <Textbox Name="Textbox46">
+                        <Textbox Name="Cost2">
                           <CanGrow>true</CanGrow>
                           <KeepTogether>true</KeepTogether>
                           <Paragraphs>
                             <Paragraph>
                               <TextRuns>
                                 <TextRun>
-                                  <Value />
+                                  <Value>=Fields!Matrice_tmp_Pondération.Value * Fields!Cost.Value</Value>
                                   <Style>
-                                    <Color>#ff0000</Color>
+                                    <FontStyle>Italic</FontStyle>
+                                    <FontSize>7pt</FontSize>
+                                    <Format>C5</Format>
                                   </Style>
                                 </TextRun>
                               </TextRuns>
-                              <Style />
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
                             </Paragraph>
                           </Paragraphs>
-                          <rd:DefaultName>Textbox46</rd:DefaultName>
+                          <rd:DefaultName>Cost</rd:DefaultName>
                           <Style>
-                            <VerticalAlign>Middle</VerticalAlign>
                             <PaddingLeft>2pt</PaddingLeft>
                             <PaddingRight>2pt</PaddingRight>
-                            <PaddingTop>2pt</PaddingTop>
-                            <PaddingBottom>2pt</PaddingBottom>
                           </Style>
                         </Textbox>
+                        <rd:Selected>true</rd:Selected>
                       </CellContents>
                     </TablixCell>
                     <TablixCell>
@@ -2372,25 +2660,28 @@
                     </TablixCell>
                     <TablixCell>
                       <CellContents>
-                        <Textbox Name="Textbox48">
+                        <Textbox Name="Cost_Control19">
                           <CanGrow>true</CanGrow>
                           <KeepTogether>true</KeepTogether>
                           <Paragraphs>
                             <Paragraph>
                               <TextRuns>
                                 <TextRun>
-                                  <Value />
+                                  <Value>=Fields!cost_matrice.Value</Value>
                                   <Style>
-                                    <Color>#ff0000</Color>
+                                    <FontStyle>Italic</FontStyle>
+                                    <FontSize>7pt</FontSize>
+                                    <Format>=Fields!MaterialCostFormat.Value</Format>
                                   </Style>
                                 </TextRun>
                               </TextRuns>
-                              <Style />
+                              <Style>
+                                <TextAlign>Right</TextAlign>
+                              </Style>
                             </Paragraph>
                           </Paragraphs>
-                          <rd:DefaultName>Textbox48</rd:DefaultName>
+                          <rd:DefaultName>Cost_Control1000000008</rd:DefaultName>
                           <Style>
-                            <VerticalAlign>Middle</VerticalAlign>
                             <PaddingLeft>2pt</PaddingLeft>
                             <PaddingRight>2pt</PaddingRight>
                             <PaddingTop>2pt</PaddingTop>
@@ -3908,6 +4199,12 @@
       </Page>
     </ReportSection>
   </ReportSections>
+  <ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>4</NumberOfColumns>
+      <NumberOfRows>2</NumberOfRows>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
   <Code>Public Function BlankZero(ByVal Value As Decimal)
     if Value = 0 then
         Return ""
@@ -3947,290 +4244,4 @@ End Function
   <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
   <rd:ReportUnitType>Cm</rd:ReportUnitType>
   <rd:ReportID>11445d30-3693-4fde-8b2e-72545e02d49c</rd:ReportID>
-  <DataSets>
-    <DataSet Name="DataSet_Result">
-      <Fields>
-        <Field Name="COMPANYNAME">
-          <DataField>COMPANYNAME</DataField>
-        </Field>
-        <Field Name="Text000___FORMAT__Calc_Date__">
-          <DataField>Text000___FORMAT__Calc_Date__</DataField>
-        </Field>
-        <Field Name="FORMAT_TODAY_0_4_">
-          <DataField>FORMAT_TODAY_0_4_</DataField>
-        </Field>
-        <Field Name="USERID">
-          <DataField>USERID</DataField>
-        </Field>
-        <Field Name="CurrReport_PAGENO">
-          <DataField>CurrReport_PAGENO</DataField>
-        </Field>
-        <Field Name="ShowMatriceDetail">
-          <DataField>ShowMatriceDetail</DataField>
-        </Field>
-        <Field Name="ShowABC">
-          <DataField>ShowABC</DataField>
-        </Field>
-        <Field Name="Item_TABLECAPTION__________ItemFilter">
-          <DataField>Item_TABLECAPTION__________ItemFilter</DataField>
-        </Field>
-        <Field Name="ItemFilter">
-          <DataField>ItemFilter</DataField>
-        </Field>
-        <Field Name="Item__No__">
-          <DataField>Item__No__</DataField>
-        </Field>
-        <Field Name="Item_Description">
-          <DataField>Item_Description</DataField>
-        </Field>
-        <Field Name="MatriceCostFirst">
-          <DataField>MatriceCostFirst</DataField>
-        </Field>
-        <Field Name="MatriceCostFirstFormat">
-          <DataField>MatriceCostFirstFormat</DataField>
-        </Field>
-        <Field Name="ABCCostFirst">
-          <DataField>ABCCostFirst</DataField>
-        </Field>
-        <Field Name="ABCCostFirstFormat">
-          <DataField>ABCCostFirstFormat</DataField>
-        </Field>
-        <Field Name="Rolled_up_Cost_SharesCaption">
-          <DataField>Rolled_up_Cost_SharesCaption</DataField>
-        </Field>
-        <Field Name="PageCaption">
-          <DataField>PageCaption</DataField>
-        </Field>
-        <Field Name="CapacityCostCaption">
-          <DataField>CapacityCostCaption</DataField>
-        </Field>
-        <Field Name="MaterialCostCaption">
-          <DataField>MaterialCostCaption</DataField>
-        </Field>
-        <Field Name="BOMCompQtyBaseCaption">
-          <DataField>BOMCompQtyBaseCaption</DataField>
-        </Field>
-        <Field Name="ProdBOMLine_Index__DescriptionCaption">
-          <DataField>ProdBOMLine_Index__DescriptionCaption</DataField>
-        </Field>
-        <Field Name="ProdBOMLine_Index___No__Caption">
-          <DataField>ProdBOMLine_Index___No__Caption</DataField>
-        </Field>
-        <Field Name="PADSTR____Level________FORMAT_Level_Caption">
-          <DataField>PADSTR____Level________FORMAT_Level_Caption</DataField>
-        </Field>
-        <Field Name="CompItem__Base_Unit_of_Measure_Caption">
-          <DataField>CompItem__Base_Unit_of_Measure_Caption</DataField>
-        </Field>
-        <Field Name="Cost">
-          <DataField>Cost</DataField>
-        </Field>
-        <Field Name="CostFormat">
-          <DataField>CostFormat</DataField>
-        </Field>
-        <Field Name="Matrice_tmp_Pondération">
-          <DataField>Matrice_tmp_Pondération</DataField>
-        </Field>
-        <Field Name="Matrice_tmp_PondérationFormat">
-          <DataField>Matrice_tmp_PondérationFormat</DataField>
-        </Field>
-        <Field Name="Matrice_tmp__Description_centre_">
-          <DataField>Matrice_tmp__Description_centre_</DataField>
-        </Field>
-        <Field Name="Matrice_tmp__Centre_de_charges_">
-          <DataField>Matrice_tmp__Centre_de_charges_</DataField>
-        </Field>
-        <Field Name="Atelier">
-          <DataField>Atelier</DataField>
-        </Field>
-        <Field Name="matriceLoop1_Number">
-          <DataField>matriceLoop1_Number</DataField>
-        </Field>
-        <Field Name="ABC_Params_LineNo">
-          <DataField>ABC_Params_LineNo</DataField>
-        </Field>
-        <Field Name="ABC_Params_Activity">
-          <DataField>ABC_Params_Activity</DataField>
-        </Field>
-        <Field Name="ABC_Params_Ressource">
-          <DataField>ABC_Params_Ressource</DataField>
-        </Field>
-        <Field Name="ABC_Params_ActivityDesc">
-          <DataField>ABC_Params_ActivityDesc</DataField>
-        </Field>
-        <Field Name="ABC_Params_RessourceDesc">
-          <DataField>ABC_Params_RessourceDesc</DataField>
-        </Field>
-        <Field Name="ABC_Params_Rendement">
-          <DataField>ABC_Params_Rendement</DataField>
-        </Field>
-        <Field Name="ABC_Params_RendementFormat">
-          <DataField>ABC_Params_RendementFormat</DataField>
-        </Field>
-        <Field Name="ABC_Params_Unite">
-          <DataField>ABC_Params_Unite</DataField>
-        </Field>
-        <Field Name="ABC_Params_NbreOp">
-          <DataField>ABC_Params_NbreOp</DataField>
-        </Field>
-        <Field Name="ABC_Params_NbreOpFormat">
-          <DataField>ABC_Params_NbreOpFormat</DataField>
-        </Field>
-        <Field Name="ABC_Params_CoutKg">
-          <DataField>ABC_Params_CoutKg</DataField>
-        </Field>
-        <Field Name="ABC_Params_CoutKgFormat">
-          <DataField>ABC_Params_CoutKgFormat</DataField>
-        </Field>
-        <Field Name="Item__Rolled_up_Material_Cost_">
-          <DataField>Item__Rolled_up_Material_Cost_</DataField>
-        </Field>
-        <Field Name="Item__Rolled_up_Material_Cost_Format">
-          <DataField>Item__Rolled_up_Material_Cost_Format</DataField>
-        </Field>
-        <Field Name="TotalMatriceCost">
-          <DataField>TotalMatriceCost</DataField>
-        </Field>
-        <Field Name="TotalMatriceCostFormat">
-          <DataField>TotalMatriceCostFormat</DataField>
-        </Field>
-        <Field Name="TotalABC">
-          <DataField>TotalABC</DataField>
-        </Field>
-        <Field Name="TotalABCFormat">
-          <DataField>TotalABCFormat</DataField>
-        </Field>
-        <Field Name="Cost_Shares_for_this_ItemCaption">
-          <DataField>Cost_Shares_for_this_ItemCaption</DataField>
-        </Field>
-        <Field Name="BOMLoop_Number">
-          <DataField>BOMLoop_Number</DataField>
-        </Field>
-        <Field Name="ProdBOMLine_Index___No__">
-          <DataField>ProdBOMLine_Index___No__</DataField>
-        </Field>
-        <Field Name="ProdBOMLine_Index__Description">
-          <DataField>ProdBOMLine_Index__Description</DataField>
-        </Field>
-        <Field Name="BOMCompQtyBase">
-          <DataField>BOMCompQtyBase</DataField>
-        </Field>
-        <Field Name="BOMCompQtyBaseFormat">
-          <DataField>BOMCompQtyBaseFormat</DataField>
-        </Field>
-        <Field Name="PADSTR____Level________FORMAT_Level_">
-          <DataField>PADSTR____Level________FORMAT_Level_</DataField>
-        </Field>
-        <Field Name="MaterialCost">
-          <DataField>MaterialCost</DataField>
-        </Field>
-        <Field Name="MaterialCostFormat">
-          <DataField>MaterialCostFormat</DataField>
-        </Field>
-        <Field Name="CompItem__Base_Unit_of_Measure_">
-          <DataField>CompItem__Base_Unit_of_Measure_</DataField>
-        </Field>
-        <Field Name="ShowLine1">
-          <DataField>ShowLine1</DataField>
-        </Field>
-        <Field Name="MaterialCostSim">
-          <DataField>MaterialCostSim</DataField>
-        </Field>
-        <Field Name="MaterialCostSimFormat">
-          <DataField>MaterialCostSimFormat</DataField>
-        </Field>
-        <Field Name="MatriceCost">
-          <DataField>MatriceCost</DataField>
-        </Field>
-        <Field Name="MatriceCostFormat">
-          <DataField>MatriceCostFormat</DataField>
-        </Field>
-        <Field Name="TotalCostSim">
-          <DataField>TotalCostSim</DataField>
-        </Field>
-        <Field Name="TotalCostSimFormat">
-          <DataField>TotalCostSimFormat</DataField>
-        </Field>
-        <Field Name="ABCCost">
-          <DataField>ABCCost</DataField>
-        </Field>
-        <Field Name="ABCCostFormat">
-          <DataField>ABCCostFormat</DataField>
-        </Field>
-        <Field Name="Integer_Number">
-          <DataField>Integer_Number</DataField>
-        </Field>
-        <Field Name="Matrice_tmp__Centre_de_charges__Control1000000005">
-          <DataField>Matrice_tmp__Centre_de_charges__Control1000000005</DataField>
-        </Field>
-        <Field Name="Matrice_tmp_Pondération_Control1000000006">
-          <DataField>Matrice_tmp_Pondération_Control1000000006</DataField>
-        </Field>
-        <Field Name="Matrice_tmp_Pondération_Control1000000006Format">
-          <DataField>Matrice_tmp_Pondération_Control1000000006Format</DataField>
-        </Field>
-        <Field Name="Matrice_tmp__Description_centre__Control1000000007">
-          <DataField>Matrice_tmp__Description_centre__Control1000000007</DataField>
-        </Field>
-        <Field Name="Cost_Control1000000008">
-          <DataField>Cost_Control1000000008</DataField>
-        </Field>
-        <Field Name="Cost_Control1000000008Format">
-          <DataField>Cost_Control1000000008Format</DataField>
-        </Field>
-        <Field Name="cost_matrice">
-          <DataField>cost_matrice</DataField>
-        </Field>
-        <Field Name="cost_matriceFormat">
-          <DataField>cost_matriceFormat</DataField>
-        </Field>
-        <Field Name="Atelier_Control1000000017">
-          <DataField>Atelier_Control1000000017</DataField>
-        </Field>
-        <Field Name="matriceLoop_Number">
-          <DataField>matriceLoop_Number</DataField>
-        </Field>
-        <Field Name="ABC_Params_LineNo2">
-          <DataField>ABC_Params_LineNo2</DataField>
-        </Field>
-        <Field Name="ABC_Params_Activity2">
-          <DataField>ABC_Params_Activity2</DataField>
-        </Field>
-        <Field Name="ABC_Params_Ressource2">
-          <DataField>ABC_Params_Ressource2</DataField>
-        </Field>
-        <Field Name="ABC_Params_ActivityDesc2">
-          <DataField>ABC_Params_ActivityDesc2</DataField>
-        </Field>
-        <Field Name="ABC_Params_RessourceDesc2">
-          <DataField>ABC_Params_RessourceDesc2</DataField>
-        </Field>
-        <Field Name="ABC_Params_Rendement2">
-          <DataField>ABC_Params_Rendement2</DataField>
-        </Field>
-        <Field Name="ABC_Params_Rendement2Format">
-          <DataField>ABC_Params_Rendement2Format</DataField>
-        </Field>
-        <Field Name="ABC_Params_Unite2">
-          <DataField>ABC_Params_Unite2</DataField>
-        </Field>
-        <Field Name="ABC_Params_NbreOp2">
-          <DataField>ABC_Params_NbreOp2</DataField>
-        </Field>
-        <Field Name="ABC_Params_NbreOp2Format">
-          <DataField>ABC_Params_NbreOp2Format</DataField>
-        </Field>
-        <Field Name="ABC_Params_CoutKg2">
-          <DataField>ABC_Params_CoutKg2</DataField>
-        </Field>
-        <Field Name="ABC_Params_CoutKg2Format">
-          <DataField>ABC_Params_CoutKg2Format</DataField>
-        </Field>
-      </Fields>
-      <Query>
-        <DataSourceName>DataSource</DataSourceName>
-        <CommandText />
-      </Query>
-    </DataSet>
-  </DataSets>
 </Report>
