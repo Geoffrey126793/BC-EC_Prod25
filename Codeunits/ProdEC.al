@@ -11,6 +11,7 @@ codeunit 50098 ProdEC
         Item: Record Item;
         BomH: Record "Production BOM Header";
         tmp: Decimal;
+        cu50045: codeunit "Integration Tft and Prod";
     begin
         if (DT2Time(ProductionOrder."Starting Date-Time") <> ProductionOrder."Starting Time") then begin
             ProductionOrder."Starting Time" := DT2Time(ProductionOrder."Starting Date-Time");  //recalcul Time, erreur via WebService UTC
@@ -31,6 +32,7 @@ codeunit 50098 ProdEC
                     ProductionOrder."Quantité MP" := ProductionOrder.Quantity * tmp;
                 end;
             end;
+        ProductionOrder."Effectif Nomenclature" := cu50045.GetEffectifProd(ProductionOrder."No.");
     end;
 
     [EventSubscriber(ObjectType::Report, 50058, 'OnAfterRefreshProdOrder', '', false, false)]
