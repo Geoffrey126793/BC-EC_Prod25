@@ -20,6 +20,7 @@ codeunit 50047 Integration_Purchase
     local procedure T39_OnCheckPurchasePostRestrictions(var Sender: Record "Purchase Header")
     var
         Text50000: Label 'Validation impossible pour la commande No %1, Cette commande n''a pas reçue de Visa';
+
     begin
         if (Sender."Document Type" = Sender."Document Type"::Order) and
           (Sender."Status Visa" = Sender."Status Visa"::"On standby visa ")
@@ -34,13 +35,19 @@ codeunit 50047 Integration_Purchase
     var
         PurchLine2: Record "Purchase Line";
         Text50001: Label 'Unit cost is required for %1 = %2, %3 = %4, %5 = %6.';
+        DocumentTotals: Codeunit "Document Totals";
+        TotalPurchaseLine: Record "Purchase Line";
+        VATAmount: Decimal;
+        InvoiceDiscountAmount: Decimal;
+        InvoiceDiscountPct: Decimal;
     begin
-        if (PurchHeader."Document Type" = PurchHeader."Document Type"::Invoice) or (PurchHeader."Document Type" = PurchHeader."Document Type"::"Credit Memo") then begin
-
-            PurchHeader.CalcFields("Amount Including VAT");
-            if PurchHeader."Vérification Montant TTC" <> PurchHeader."Amount Including VAT" then
-                Error('Le montant TTC ne correspond pas');
-        end;
+        IF (PurchHeader."Document Type" = PurchHeader."Document Type"::Invoice) OR (PurchHeader."Document Type" = PurchHeader."Document Type"::"Credit Memo") THEN BEGIN
+            DocumentTotals.CalculatePurchaseSubPageTotals(
+            PurchHeader, TotalPurchaseLine, VATAmount, InvoiceDiscountAmount, InvoiceDiscountPct);
+            PurchHeader.CALCFIELDS("Amount Including VAT");
+            IF PurchHeader."Vérification Montant TTC" <> TotalPurchaseLine."Amount Including VAT" THEN
+                ERROR('Le montant TTC ne correspond pas');
+        END;
 
         PurchLine2.Reset;
         PurchLine2.SetRange("Document No.", PurchHeader."No.");

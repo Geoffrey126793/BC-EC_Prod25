@@ -187,6 +187,14 @@ page 50033 "OF WS"
                 field(PoidsCarton; Items."Poids carton")
                 {
                 }
+                field(CartonsParEtage; Items."Nbre cartons par etage")
+                {
+
+                }
+                field(EtagesParPalettes; Items."Nbre etages par palette")
+                {
+
+                }
             }
         }
     }

@@ -1,5 +1,13 @@
 pageextension 70104 pageextension70104 extends "Item Journal"
 {
+    layout
+    {
+        addafter(ShortcutDimCode8)
+        {
+            field(Raison; Raison)
+            { }
+        }
+    }
     actions
     {
 

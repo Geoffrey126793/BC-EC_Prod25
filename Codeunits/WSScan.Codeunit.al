@@ -3071,7 +3071,7 @@ codeunit 50026 "WS Scan"
             ILE.Reset;
             ILE.SetRange("Entry Type", ILE."Entry Type"::Output);
             ILE.SetRange("Document No.", OrderNo);
-            if (not ILE.FindFirst) and (not (CopyStr(ProdLine."Item No.", 1, 5) = '5-FRS')) then
+            if (not ILE.FindFirst) and (not (CopyStr(ProdLine."Item No.", 1, 5) = '5-FRS')) and (not (CopyStr(ProdLine."Item No.", 1, 5) = '5-IQF')) then
                 Error('Impossible de terminer');
 
             AddAllConsoOF(OrderNo, OrderLine, Today);

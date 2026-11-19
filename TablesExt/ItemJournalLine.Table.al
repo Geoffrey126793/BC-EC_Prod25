@@ -40,6 +40,10 @@ tableextension 50023 ItemJournalLineEC extends "Item Journal Line"
             Description = 'ADV-001TEMP';
             Editable = false;
         }
+        field(50018; "Raison"; Text[30])
+        {
+            Caption = 'Raison';
+        }
         field(50100; Consign; Boolean)
         {
             Caption = 'Consign';

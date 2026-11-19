@@ -31,6 +31,11 @@ query 50092 "Item With Family"
 
             }
 
+            column(Reorder_Point; "Reorder Point")
+            {
+
+            }
+
         }
     }
 }

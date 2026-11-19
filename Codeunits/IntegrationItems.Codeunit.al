@@ -373,7 +373,7 @@ codeunit 50046 Integration_Items
         InStr: InStream;
     begin
         //smtp.CreateMessage('Xerox@europacuisson.com','Xerox@europacuisson.com','g.dangremont@europacuisson.com;r.mathijs@europacuisson.com;Franck.Szczepanski@europacuisson.com;e.pressez@europacuisson.com','Stock minimum','',TRUE);
-        emailmsg.Create('g.dangremont@europacuisson.com;YannFoucray@europacuisson.com;Pauline.Celet@europacuisson.com;encoder2@europacuisson.com;qualite@europacuisson.com;jacques.Ayissi@europacuisson.com;t.hardy@europacuisson.com;Nabil.Aissal@europacuisson.com', 'DLC expirées < 2 mois', '', true);
+        emailmsg.Create('g.dangremont@europacuisson.com;YannFoucray@europacuisson.com;Pauline.Celet@europacuisson.com;encoder2@europacuisson.com;qualite@europacuisson.com;jacques.Ayissi@europacuisson.com;t.hardy@europacuisson.com;Nabil.Aissal@europacuisson.com;Ariane.PetitSerennes@europacuisson.com', 'DLC expirées < 2 mois', '', true);
         f := FileMgmt.ServerTempFileName('pdf');
         rDLC.SaveAsPdf(f);
         if FileMgmt.ServerFileExists(f) then begin

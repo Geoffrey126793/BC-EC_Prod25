@@ -21,6 +21,10 @@ tableextension 50024 ItemLedgerEntryEC extends "Item Ledger Entry"
             Description = 'ADV-001';
             Editable = false;
         }
+        field(50018; "Raison"; Text[30])
+        {
+            Caption = 'Raison';
+        }
         field(50025; "Discount Rule of Item Free"; Code[20])
         {
             Caption = 'Discount Rule of Item Free';

@@ -1033,6 +1033,7 @@ codeunit 50045 "Integration Tft and Prod"
         CUScanManagment_l: Codeunit "Scan Management";
     begin
         CUScanManagment_l.PostPallet(ItemJournalLine, NewItemLedgEntry);
+        NewItemLedgEntry.Raison := ItemJournalLine.Raison;
     end;
 
     [EventSubscriber(ObjectType::Codeunit, 22, 'OnBeforeCheckItemTrackingInformation', '', false, false)]

@@ -14468,6 +14468,26 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Alert List - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 3169754856 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A approuver</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AllCueEC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3169754856 - Control 2129736186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tâches à effectuer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AllCueEC - Control GroupNameEC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3169754856 - Control 1656277055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Factures achats approuvées</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AllCueEC - Control CountPurchInvApproved - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3169754856 - Control 3319760346 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Factures achats à approuver</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AllCueEC - Control Requests to Approve - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 3931314104 - Control 2743067488 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Nombre de colis</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -15793,10 +15813,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Misc Batch - Action 1 - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 709014508 - Action 4260528206 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>2</source>
+        <trans-unit id="Page 709014508 - Action 252313884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CheckPeppol</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page Misc Batch - Action 2 - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Misc Batch - Action CheckPeppol - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 4061994863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>OF WS</source>
