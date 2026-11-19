@@ -85,6 +85,8 @@ page 50035 "Palettes expedition"
                         if exv.Get(NoExpedition) then
                             NoClient := exv."Sell-to Customer No.";
                         Cust.Get(NoClient);
+                        Lng := Cust."Language Code";
+                        if Lng = '' THEN Lng := 'FR';
                         case Cust.EtiquetteExp of
                             'TELLO':
                                 begin

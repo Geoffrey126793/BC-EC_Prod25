@@ -4,6 +4,8 @@ report 50088 "Fiche palette expedition LLBG"
     RDLCLayout = './Report/rdlc/FichepaletteexpeditionLLBG.rdlc';
     UsageCategory = ReportsAndAnalysis;
 
+    PdfFontEmbedding = Yes;
+
     dataset
     {
         dataitem("Integer"; "Integer")

@@ -171,7 +171,7 @@ report 50090 "Fiche palette expedition GS1"
                 if (CustNo = 'C03951') then begin
                     showLogoEC := false;
                     setLanguage('ESP');
-                    CurrReport.Language := 3082;
+                    CurrReport.Language := 1034;
                 end;
             end;
 
