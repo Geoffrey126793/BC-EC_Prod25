@@ -33,5 +33,18 @@ pageextension 70086 pageextension70086 extends "Vendor List"
             }
         }
     }
+    actions
+    {
+        modify("Sent Emails_Promoted")
+        { visible = false; }
+        modify(ApplyTemplate_Promoted)
+        { visible = false; }
+        addafter(ApplyTemplate_Promoted)
+        {
+            actionref(Ledger_Promoted; "Ledger E&ntries")
+            { }
+        }
+
+    }
 }
 

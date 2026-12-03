@@ -74,6 +74,15 @@ pageextension 70034 pageextension70034 extends "Posted Sales Shipments"
             field("Quantité totale"; "Quantité totale")
             {
             }
+            field("Resultat echantillon"; "Resultat echantillon")
+            {
+
+            }
+
+            field("Commentaire retour echantillon"; "Commentaire retour echantillon")
+            {
+
+            }
         }
     }
 

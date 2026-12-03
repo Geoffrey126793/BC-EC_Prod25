@@ -43,7 +43,20 @@ pageextension 70124 pageextension70124 extends "Contact List"
             }
         }
     }
+    var
+        AB6Tools: Codeunit "Absys - tools PJ";
+        UserMgt: Codeunit "User Setup Management";
 
+    trigger OnOpenPage()
+    begin
+        if not (AB6Tools.GetRole('SALES-CUST2') or (AB6Tools.GetRole('COMMERCIAUX'))) then
+            Error('Désactivé');
+        if UserMgt.GetRespCenter(0, '') <> '' then begin
+            FilterGroup(9);
+            SetFilter("Salesperson Code", UserMgt.GetRespCenter(0, ''));
+            FilterGroup(0);
+        end;
+    end;
 
 
 }

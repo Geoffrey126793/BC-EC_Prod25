@@ -123,6 +123,14 @@ tableextension 50062 SalesShipmentHeaderEC extends "Sales Shipment Header"
             CalcFormula = Sum("Sales Shipment Line"."Item Charge Base Amount" WHERE("Document No." = FIELD("No.")));
             FieldClass = FlowField;
         }
+        field(50120; "Resultat echantillon"; Code[30])
+        {
+            TableRelation = Code.Code where("Table No" = CONST(110), "Field No" = CONST(50120));
+        }
+        field(50121; "commentaire retour echantillon"; Text[1024])
+        {
+
+        }
         field(52000; "Quantité totale"; Decimal)
         {
             CalcFormula = Sum("Sales Shipment Line"."Quantity (Base)" WHERE("Sell-to Customer No." = FIELD("Sell-to Customer No."),

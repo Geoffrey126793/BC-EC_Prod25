@@ -68,33 +68,6 @@ pageextension 70090 pageextension70090 extends "Item List"
             field("Net Change"; "Net Change")
             {
             }
-            field("Criteria 1"; "Criteria 1")
-            {
-            }
-            field("Criteria 2"; "Criteria 2")
-            {
-            }
-            field("Criteria 3"; "Criteria 3")
-            {
-            }
-            field("Criteria 4"; "Criteria 4")
-            {
-            }
-            field("Criteria 5"; "Criteria 5")
-            {
-            }
-            field("Criteria 6"; "Criteria 6")
-            {
-            }
-            field("Criteria 7"; "Criteria 7")
-            {
-            }
-            field("Criteria 8"; "Criteria 8")
-            {
-            }
-            field("Criteria 9"; "Criteria 9")
-            {
-            }
             field("Sales (Qty.)"; "Sales (Qty.)")
             {
             }
@@ -108,16 +81,7 @@ pageextension 70090 pageextension70090 extends "Item List"
             {
                 Visible = ShowCout;
             }
-            field("Criteria 10"; "Criteria 10")
-            {
-            }
-            field("Criteria 11"; "Criteria 11")
-            {
-                Visible = ShowCrit11;
-            }
-            field("Criteria 12"; "Criteria 12")
-            {
-            }
+
             field(TypePalette; TypePalette)
             {
             }
@@ -229,6 +193,44 @@ pageextension 70090 pageextension70090 extends "Item List"
             {
 
             }
+            field("Criteria 1"; "Criteria 1")
+            {
+            }
+            field("Criteria 2"; "Criteria 2")
+            {
+            }
+            field("Criteria 3"; "Criteria 3")
+            {
+            }
+            field("Criteria 4"; "Criteria 4")
+            {
+            }
+            field("Criteria 5"; "Criteria 5")
+            {
+            }
+            field("Criteria 6"; "Criteria 6")
+            {
+            }
+            field("Criteria 7"; "Criteria 7")
+            {
+            }
+            field("Criteria 8"; "Criteria 8")
+            {
+            }
+            field("Criteria 9"; "Criteria 9")
+            {
+            }
+            field("Criteria 10"; "Criteria 10")
+            {
+            }
+            field("Criteria 11"; "Criteria 11")
+            {
+                Visible = ShowCrit11;
+            }
+            field("Criteria 12"; "Criteria 12")
+            {
+            }
+
         }
         addafter(Control1906840407)
         {

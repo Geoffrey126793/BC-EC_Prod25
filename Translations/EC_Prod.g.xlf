@@ -25698,25 +25698,40 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">XmlPort Sales Invoice - PEPPOLBIS3.0EC - Control SalesInvoiceHeader."No." - Property Caption</note>
         </trans-unit>
+        <trans-unit id="PageExtension 1807472804 - Control 1724385043 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1635918338">
+          <source>Résumé</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension CreateInteractionEC - Control Resume - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3884408257 - Action 1756214987 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 956135699">
           <source>Afficher le fichier attaché</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension IncomingDocumentEC - Action ShowAttachedDoc - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 743820453 - Control 255706877 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3021275367">
+          <source>Pièces jointes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension OpportunityCardEC - Control OpportunityAttachments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 743820453 - Control 936718985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3021275367">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension OpportunityCardEC - Control Description1 - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 2049175417 - Action 3449351971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
           <source>Confirmer les palettes</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension pageextension70020 - Action Confirmer les palettes - Property Caption</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2049175417 - Action 3418913394 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
-          <source>&lt;Action1000000003&gt;</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension pageextension70020 - Action &lt;Action1000000003&gt; - Property Caption</note>
-        </trans-unit>
         <trans-unit id="PageExtension 2049175417 - Action 1878869736 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
           <source>Envoyer à l'impression</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension pageextension70020 - Action Envoyer à l'impression - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2049175417 - Action 2158246464 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3373253667">
+          <source>Palettes expédition</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension pageextension70020 - Action FichesPalettes - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 773782183 - Action 1295210432 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2420212404">
           <source>Fichier Peppol</source>
@@ -26457,6 +26472,16 @@
           <source>Crédit</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension pageextension70315 - Control Control1000000001 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2553685789 - Control 3073787371 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 21747839">
+          <source>Echantillons en cours</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension SalesHistFactBox - Control NbEchantillonsEnCours - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2553685789 - Control 3982261993 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 21747839">
+          <source>Echantillons envoyés</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension SalesHistFactBox - Control NbEchantillonsEnvoyes - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 3867870459 - Field 1720288002 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1682139193">
           <source>Bank No for CODA Doc</source>
@@ -27733,6 +27758,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension ItemJournalLineEC - Field Qty Item Source of Item Free - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 152976864 - Field 3725106284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 346005766">
+          <source>Raison</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ItemJournalLineEC - Field Raison - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 152976864 - Field 3776109167 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 346005766">
           <source>Reason Free Code</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -27842,6 +27872,11 @@
           <source>Qty Item Source of Item Free</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension ItemLedgerEntryEC - Field Qty Item Source of Item Free - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 811168934 - Field 3725106284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4089294192">
+          <source>Raison</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ItemLedgerEntryEC - Field Raison - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 811168934 - Field 4181826175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4089294192">
           <source>Reason Free Code</source>
@@ -28217,6 +28252,21 @@
           <source>OTS demain</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension ManufacturingCueEC - Field OTS demain - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1259966441 - Field 3918332740 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1742461299">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension OpportunityEC - Field DescriptionEC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1259966441 - Field 1595478358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1742461299">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension OpportunityEC - Field StatusEC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1124862349 - Field 1253185893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3127386831">
+          <source>Date de début</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension OpportunityEntryEC - Field Start_Date - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 425474101 - Field 580412389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2439862127">
           <source>Document Date</source>
@@ -29983,6 +30033,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentHeaderEC - Field Commentaire CMR - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 4143506595 - Field 67249686 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>commentaire retour echantillon</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentHeaderEC - Field commentaire retour echantillon - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 4143506595 - Field 3397381705 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
           <source>Cout echantillon - Produits</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -30088,6 +30143,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentHeaderEC - Field Ref Envoi - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 4143506595 - Field 912693091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Resultat echantillon</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentHeaderEC - Field Resultat echantillon - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 4143506595 - Field 1579047687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
           <source>Territory Code</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -30142,6 +30202,11 @@
           <source>Transport Unit Price</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension SalesShipmentLineEC - Field Transport Unit Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 367739781 - Field 147311699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 341757143">
+          <source>Résumé</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension SegmentLineEC - Field Résumé - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 1846712215 - Field 3168444338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2271291437">
           <source>Address</source>

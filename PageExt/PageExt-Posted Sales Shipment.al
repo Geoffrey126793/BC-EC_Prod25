@@ -22,6 +22,31 @@ pageextension 70020 pageextension70020 extends "Posted Sales Shipment"
 
             }
         }
+        addafter(Billing)
+        {
+            Group(Echantillons)
+            {
+                field("Cout echantillon - Produits"; "Cout echantillon - Produits")
+                {
+
+                }
+                field("Cout echantillon - Transport"; "Cout echantillon - Transport")
+                {
+
+                }
+                field("Resultat echantillon"; "Resultat echantillon")
+                {
+
+                }
+
+                field("Commentaire retour echantillon"; "Commentaire retour echantillon")
+                {
+
+                    MultiLine = true;
+                }
+
+            }
+        }
     }
     actions
     {
@@ -34,9 +59,6 @@ pageextension 70020 pageextension70020 extends "Posted Sales Shipment"
             action("Confirmer les palettes")
             {
                 Caption = 'Confirmer les palettes';
-                Promoted = true;
-                PromotedCategory = Category5;
-                PromotedIsBig = true;
                 RunPageMode = View;
 
                 trigger OnAction()
@@ -82,8 +104,6 @@ pageextension 70020 pageextension70020 extends "Posted Sales Shipment"
             {
                 Caption = 'Envoyer à l''impression';
                 Image = PrintForm;
-                Promoted = true;
-                PromotedCategory = Category4;
 
                 trigger OnAction()
                 var
@@ -92,12 +112,10 @@ pageextension 70020 pageextension70020 extends "Posted Sales Shipment"
                     StartSession(sessionId, CODEUNIT::"Print EXV", CompanyName, Rec);
                 end;
             }
-            action("<Action1000000003>")
+            action("FichesPalettes")
             {
-                Caption = '<Action1000000003>';
-                Promoted = true;
-                PromotedCategory = "Report";
-                PromotedIsBig = true;
+                Caption = 'Palettes expédition';
+
 
                 trigger OnAction()
                 var
@@ -113,6 +131,34 @@ pageextension 70020 pageextension70020 extends "Posted Sales Shipment"
                 end;
             }
         }
+        addafter("&Print_Promoted")
+        {
+            actionref(SendToPrinter; "Envoyer à l'impression")
+            { }
+            actionref(FichePalet_promoted; FichesPalettes)
+            { }
+        }
+        modify("&Print_Promoted")
+        {
+            Visible = false;
+        }
+        modify("&Navigate_Promoted")
+        {
+            Visible = false;
+        }
+        modify("Update Document_Promoted")
+        {
+            Visible = false;
+        }
+        modify(PrintCertificateofSupply_Promoted)
+        {
+            Visible = false;
+        }
+        modify(CertificateOfSupplyDetails_Promoted)
+        {
+            visible = false;
+        }
+
     }
 
     var

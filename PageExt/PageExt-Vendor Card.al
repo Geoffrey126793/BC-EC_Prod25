@@ -56,8 +56,8 @@ pageextension 70085 pageextension70085 extends "Vendor Card"
             {
                 Caption = 'Commentaires sur achats';
                 RunObject = Page "Alert List";
-                RunPageLink = "Table Name" = CONST (Customer),
-                              "No." = FIELD ("No.");
+                RunPageLink = "Table Name" = CONST(Customer),
+                              "No." = FIELD("No.");
             }
         }
         addafter("Return Orders")
@@ -65,15 +65,28 @@ pageextension 70085 pageextension70085 extends "Vendor Card"
             action("Tarif transport / unité")
             {
                 RunObject = Page "Tarif transport / unité";
-                RunPageLink = Fournisseur = FIELD ("No."),
-                              "Type Prix" = CONST (Tpt);
+                RunPageLink = Fournisseur = FIELD("No."),
+                              "Type Prix" = CONST(Tpt);
             }
             action("Tarif transport admin")
             {
                 RunObject = Page "Tarif transport admin";
-                RunPageLink = Fournisseur = FIELD ("No."),
-                              "Type Prix" = CONST (Admin);
+                RunPageLink = Fournisseur = FIELD("No."),
+                              "Type Prix" = CONST(Admin);
             }
+        }
+        modify(MergeDuplicate_Promoted)
+        { visible = false; }
+        modify(ApplyTemplate_Promoted)
+        { visible = false; }
+        modify("Sent Emails_Promoted")
+        { visible = false; }
+        modify(Email_Promoted)
+        { visible = false; }
+        addafter(ApplyTemplate_Promoted)
+        {
+            actionref(Ledger_Promoted; "Ledger E&ntries")
+            { }
         }
     }
 }

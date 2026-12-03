@@ -134,7 +134,7 @@ pageextension 70122 pageextension70122 extends "Purchase Order"
                 Ellipsis = true;
                 Image = SendToMultiple;
                 Promoted = true;
-                PromotedCategory = Category10;
+                PromotedCategory = Process;
                 PromotedIsBig = true;
                 ToolTip = 'Prepare to send the document according to the vendor''s sending profile, such as attached to an email. The Send document to window opens first so you can confirm or select a sending profile.';
 
@@ -157,6 +157,20 @@ pageextension 70122 pageextension70122 extends "Purchase Order"
             {
             }
         }
+        modify("Create &Whse. Receipt")
+        {
+            Promoted = false;
+        }
+        modify("Create Inventor&y Put-away/Pick")
+        {
+            Promoted = false;
+        }
+        modify("Archive Document")
+        {
+            Promoted = false;
+        }
+
+
     }
     var
         showType: Boolean;

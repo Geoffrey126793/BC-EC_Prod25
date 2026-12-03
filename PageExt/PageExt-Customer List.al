@@ -178,7 +178,18 @@ pageextension 70073 pageextension70073 extends "Customer List"
         {
             Visible = false;
         }
-
+        modify(Email_Promoted)
+        {
+            Visible = false;
+        }
+        modify(PaymentRegistration_Promoted)
+        {
+            Visible = false;
+        }
+        modify(ApplyTemplate_Promoted)
+        {
+            Visible = false;
+        }
         addafter("PriceLists")
         {
             action(Sales_PricesEC)

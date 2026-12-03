@@ -129,6 +129,5 @@ codeunit 50098 ProdEC
     end;
 
 
-    var
-        myInt: Integer;
+
 }

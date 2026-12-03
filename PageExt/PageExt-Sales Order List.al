@@ -6,11 +6,7 @@ pageextension 70260 pageextension70260 extends "Sales Order List"
         {
             Width = 14;
         }
-        modify("Sell-to Country/Region Code")
-        {
-            Style = Unfavorable;
-            StyleExpr = "Sell-to Country/Region Code" = 'GB';
-        }
+
         modify("Ship-to Country/Region Code")
         {
             Visible = true;
@@ -130,6 +126,19 @@ pageextension 70260 pageextension70260 extends "Sales Order List"
                 end;
             }
         }
+        modify("Create &Warehouse Shipment")
+        {
+            Visible = false;
+        }
+        modify("Create Inventor&y Put-away/Pick")
+        {
+            Visible = false;
+        }
+        modify("Pick Instruction")
+        { Visible = false; }
+        modify(AttachAsPDF)
+        { Promoted = false;}
+
     }
 
     var
@@ -144,12 +153,13 @@ pageextension 70260 pageextension70260 extends "Sales Order List"
     trigger OnAfterGetRecord()
     var
         Cust: Record Customer;
+
     begin
         if "Customer Shipment Blocked" then
             ClientBloque := 'LIVRAISON BLOQUEE'
         else
             ClientBloque := 'OK';
-
+        
         if ("Status credit" <> "Status credit"::Ok) and ("Status credit" <> "Status credit"::"Libéré manuellement") then
             ClientBloque := 'LIVRAISON BLOQUEE';
 

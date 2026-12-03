@@ -98,6 +98,18 @@ pageextension 70173 pageextension70173 extends "Transfer Order"
             }
 
         }
+        modify("Create Whse. S&hipment")
+        {
+            Promoted = false;
+        }
+        modify("Create Inventor&y Put-away/Pick")
+        {
+            Promoted = false;
+        }
+        modify("Create &Whse. Receipt")
+        {
+            Promoted = false;
+        }
     }
 }
 

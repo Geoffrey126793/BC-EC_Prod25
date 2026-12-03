@@ -7,6 +7,14 @@ pageextension 70022 pageextension70022 extends "Posted Sales Invoice"
     }
     actions
     {
+        modify("&Track Package_Promoted")
+        {
+            visible = false;
+        }
+        modify(ChangePaymentService_Promoted)
+        {
+            Visible = false;
+        }
         modify(SendCustom)
         {
             Visible = false;
